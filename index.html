@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Kids Marketplace</title>
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+
+<header>
+  <h1>Kids Marketplace</h1>
+  <input id="search" placeholder="Buscar productos...">
+  <button id="open-cart">🛒 Carrito (<span id="cart-count">0</span>)</button>
+  <button id="open-history">📜 Historial</button>
+</header>
+
+<div class="categories">
+  <button data-cat="all" class="active">Todos</button>
+  <button data-cat="ropa">Ropa</button>
+  <button data-cat="juguetes">Juguetes</button>
+  <button data-cat="bebidas">Bebidas</button>
+  <button data-cat="comida">Comida</button>
+</div>
+
+<div id="productContainer" class="grid"></div>
+
+<div id="modal-cart" class="modal">
+  <div class="box">
+    <h2>Carrito</h2>
+    <div id="cart-items"></div>
+    <h3>Total: <span id="cart-total">0</span> sats</h3>
+    <button id="checkout-sats" class="btn">Pagar ⚡</button>
+    <button id="close-cart" class="btn red">Cerrar</button>
+  </div>
+</div>
+
+<div id="invoice-modal" class="modal">
+  <div class="box">
+    <h2>Factura Lightning ⚡</h2>
+    <p id="invoice-status"></p>
+    <img id="invoice-qr" style="display:none;" />
+    <p id="invoice-bolt"></p>
+    <button id="copy-bolt" class="btn">Copiar</button>
+    <button id="close-invoice" class="btn red">Cerrar</button>
+  </div>
+</div>
+
+<div id="history-modal" class="modal">
+  <div class="box">
+    <h2>Historial de Compras ⚡</h2>
+    <div id="history-items">
+          </div>
+    <button id="close-history" class="btn red">Cerrar</button>
+  </div>
+</div>
+
+<script type="module" src="src/scripts.js"></script>
+
+</body>
+</html>
